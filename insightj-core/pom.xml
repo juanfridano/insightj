@@ -8,4 +8,5 @@
         <version>0.1.0-SNAPSHOT</version>
     </parent>
     <artifactId>insightj-core</artifactId>
+    <packaging>jar</packaging>
 </project>

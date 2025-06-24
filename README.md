@@ -13,3 +13,30 @@ Modules:
 - insightj-core: shared runtime tracing logic
 - insightj-spring-boot: Spring Boot auto-configuration
 - insightj-maven-plugin: Maven goal to verify performance during build
+
+
+┌────────────────────────────┐
+│      User's Application    │
+│ (Spring Boot + Hibernate)  │
+└────────────┬───────────────┘
+             │
+      Auto-config by:
+      insightj-spring-boot
+             │
+   Registers Hibernate hooks
+             │
+     Captures SQL behavior
+             ▼
+   ┌──────────────────────┐
+   │    insightj-core     │
+   │  (Collector + Event) │
+   └──────────────────────┘
+             │
+       Stores per-request data
+             ▼
+ ┌────────────────────────────┐
+ │ insightj-maven-plugin OR   │
+ │ actuator endpoint/log file │
+ └────────────────────────────┘
+             │
+         External output
