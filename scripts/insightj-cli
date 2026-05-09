@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$repo_root"
+mvn -q -pl insightj-cli -am compile >/dev/null
+mvn -q -f insightj-cli/pom.xml dependency:build-classpath -Dmdep.outputFile=../target/insightj-cli.classpath >/dev/null
+classpath="insightj-cli/target/classes:insightj-core/target/classes:$(cat target/insightj-cli.classpath)"
+exec java -cp "$classpath" dev.insightj.cli.InsightJCli "$@"

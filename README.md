@@ -15,26 +15,45 @@ Collector -> InsightJ Evidence JSON -> Doctor/Diagnosis -> Fix Engine -> Validat
 
 ## Local demo
 
-Analyze the included evidence sample:
+Analyze the included evidence sample from the repo root:
 
 ```bash
-mvn -pl insightj-cli -am compile exec:java \
-  -Dexec.mainClass=dev.insightj.cli.InsightJCli \
-  -Dexec.args="--evidence samples/n-plus-one-evidence.json --output target/insightj-report.json"
+./scripts/insightj-cli --evidence samples/n-plus-one-evidence.json --output target/insightj-report.json
 ```
 
 Expected output includes:
 
 ```text
-InsightJ analyzed 27 SQL events for GET /api/orders
-Found 1 possible N+1 issue(s):
-1. REPEATED_SELECT_N_PLUS_ONE at dev.insightj.demo.web.OrderMapper.toResponse(OrderMapper.java:18)
+InsightJ analysis for GET /api/orders (txn-orders-1)
+Queries analyzed: 27
+Findings: 1
+
+1) REPEATED_SELECT_N_PLUS_ONE [LIKELY]
+   Location: dev.insightj.demo.web.OrderMapper.toResponse(OrderMapper.java:18)
 ```
 
 Dependency-free smoke check for this environment:
 
 ```bash
 python3 scripts/smoke-nplusone.py
+```
+
+## Spring Boot/Hibernate demo app
+
+The `demo` module is a concrete Spring Boot 3 / Hibernate 6 app with a deliberately lazy `/orders` endpoint. It can run without external infrastructure using the `local` profile and H2:
+
+```bash
+mvn -q -pl insightj-core,insightj-spring-boot-starter -am install -DskipTests
+mvn -q -f demo/pom.xml spring-boot:run -Dspring-boot.run.profiles=local
+curl 'http://localhost:8080/orders?limit=25'
+```
+
+For a Postgres-backed run, start the included compose file and omit the `local` profile:
+
+```bash
+docker compose up -d postgres
+mvn -q -pl insightj-core,insightj-spring-boot-starter -am install -DskipTests
+mvn -q -f demo/pom.xml spring-boot:run
 ```
 
 ## Evidence schema v0
