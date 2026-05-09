@@ -1,0 +1,839 @@
+{
+  "serviceName": "insightj-demo",
+  "serviceVersion": "0.1.0-SNAPSHOT",
+  "environment": "local",
+  "transactionId": "txn-orders-1",
+  "transactionName": "GET /api/orders",
+  "startedAt": "2026-05-09T03:00:00Z",
+  "endedAt": "2026-05-09T03:00:01Z",
+  "events": [
+    {
+      "eventId": "evt-item-1",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1000",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-2",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1001",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 4.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-3",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1002",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 5.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-4",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1003",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 6.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-5",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1004",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-6",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1005",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 4.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-7",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1006",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 5.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-8",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1007",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 6.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-9",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1008",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-10",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1009",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 4.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-11",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1010",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 5.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-12",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1011",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 6.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-13",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1012",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-14",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1013",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 4.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-15",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1014",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 5.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-16",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1015",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 6.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-17",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1016",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-18",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1017",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 4.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-19",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1018",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 5.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-20",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1019",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 6.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-21",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1020",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-22",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1021",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 4.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-23",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1022",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 5.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-24",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1023",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 6.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-item-25",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = 1024",
+      "sqlNormalized": "select i.order_id, i.id, i.quantity, i.product_id from order_items i where i.order_id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.2,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toResponse",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 18,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.collection.spi.AbstractPersistentCollection",
+          "methodName": "readSize",
+          "fileName": "AbstractPersistentCollection.java",
+          "lineNumber": 161,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "entity": "CustomerOrder.items",
+        "hibernate": "6"
+      }
+    },
+    {
+      "eventId": "evt-other-1",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select o.id,o.customer_id,o.created_at,o.status from orders o",
+      "sqlNormalized": "select o.id,o.customer_id,o.created_at,o.status from orders o",
+      "operation": "SELECT",
+      "durationMs": 2.1,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [],
+      "tags": {}
+    },
+    {
+      "eventId": "evt-other-2",
+      "transactionId": "txn-orders-1",
+      "transactionName": "GET /api/orders",
+      "httpMethod": "GET",
+      "path": "/api/orders",
+      "sqlRaw": "select c.id,c.email,c.name from customers c where c.id = 42",
+      "sqlNormalized": "select c.id,c.email,c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 2.1,
+      "timestamp": "2026-05-09T03:00:00Z",
+      "stackFrames": [],
+      "tags": {}
+    }
+  ]
+}

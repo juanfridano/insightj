@@ -1,0 +1,693 @@
+{
+  "serviceName": "insightj-demo",
+  "serviceVersion": "0.1.0-SNAPSHOT",
+  "environment": "local",
+  "transactionId": "tx-orders-001",
+  "transactionName": "GET /orders",
+  "startedAt": "2026-05-08T00:00:00Z",
+  "endedAt": "2026-05-08T00:00:01Z",
+  "events": [
+    {
+      "eventId": "evt-parent",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select o.id, o.customer_id from orders o order by o.created_at desc limit 100",
+      "sqlNormalized": "select o.id, o.customer_id from orders o order by o.created_at desc limit ?",
+      "operation": "SELECT",
+      "durationMs": 12.5,
+      "timestamp": "2026-05-08T00:00:00Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "phase": "parent"
+      }
+    },
+    {
+      "eventId": "evt-customer-01",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 1",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 2.1,
+      "timestamp": "2026-05-08T00:00:00.001000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-02",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 2",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 2.2,
+      "timestamp": "2026-05-08T00:00:00.002000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-03",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 3",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 2.3,
+      "timestamp": "2026-05-08T00:00:00.003000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-04",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 4",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 2.4,
+      "timestamp": "2026-05-08T00:00:00.004000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-05",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 5",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 2.5,
+      "timestamp": "2026-05-08T00:00:00.005000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-06",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 6",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 2.6,
+      "timestamp": "2026-05-08T00:00:00.006000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-07",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 7",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 2.7,
+      "timestamp": "2026-05-08T00:00:00.007000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-08",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 8",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 2.8,
+      "timestamp": "2026-05-08T00:00:00.008000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-09",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 9",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 2.9,
+      "timestamp": "2026-05-08T00:00:00.009000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-10",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 10",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.0,
+      "timestamp": "2026-05-08T00:00:00.010000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-11",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 11",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.1,
+      "timestamp": "2026-05-08T00:00:00.011000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-12",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 12",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.2,
+      "timestamp": "2026-05-08T00:00:00.012000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-13",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 13",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.3,
+      "timestamp": "2026-05-08T00:00:00.013000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-14",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 14",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.4,
+      "timestamp": "2026-05-08T00:00:00.014000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-15",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 15",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.5,
+      "timestamp": "2026-05-08T00:00:00.015000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-16",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 16",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.6,
+      "timestamp": "2026-05-08T00:00:00.016000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-17",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 17",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.7,
+      "timestamp": "2026-05-08T00:00:00.017000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-18",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 18",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.8,
+      "timestamp": "2026-05-08T00:00:00.018000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-19",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 19",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 3.9,
+      "timestamp": "2026-05-08T00:00:00.019000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-20",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 20",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 4.0,
+      "timestamp": "2026-05-08T00:00:00.020000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    },
+    {
+      "eventId": "evt-customer-21",
+      "transactionId": "tx-orders-001",
+      "transactionName": "GET /orders",
+      "httpMethod": "GET",
+      "path": "/orders",
+      "sqlRaw": "select c.id, c.name from customers c where c.id = 21",
+      "sqlNormalized": "select c.id, c.name from customers c where c.id = ?",
+      "operation": "SELECT",
+      "durationMs": 4.1,
+      "timestamp": "2026-05-08T00:00:00.021000Z",
+      "stackFrames": [
+        {
+          "className": "dev.insightj.demo.web.OrderMapper",
+          "methodName": "toDto",
+          "fileName": "OrderMapper.java",
+          "lineNumber": 14,
+          "userCode": true
+        },
+        {
+          "className": "org.hibernate.loader.Loader",
+          "methodName": "load",
+          "fileName": "Loader.java",
+          "lineNumber": 123,
+          "userCode": false
+        }
+      ],
+      "tags": {
+        "association": "CustomerOrder.customer"
+      }
+    }
+  ]
+}

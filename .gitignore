@@ -1,0 +1,27 @@
+# Build outputs
+target/
+build/
+out/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local env/secrets
+.env
+.env.*
+!.env.example
+
+# Logs / generated reports
+*.log
+insightj-report*.json

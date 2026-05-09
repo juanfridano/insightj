@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/insightj_demo
+    username: insightj
+    password: insightj
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        generate_statistics: true
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+insightj:
+  enabled: true
+  service-name: insightj-demo
+  output-dir: target/insightj
